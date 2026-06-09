@@ -1,0 +1,58 @@
+body {
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.app-page {
+  min-height: 100vh;
+}
+
+.app-header {
+  padding: 1.5rem;
+  border: 1px solid #dbe4ee;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(23, 32, 51, 0.06);
+}
+
+.calculator-card,
+.result-card,
+.chart-card {
+  border: 1px solid #dbe4ee;
+  border-radius: 8px;
+}
+
+.main-result {
+  border-color: rgba(25, 135, 84, 0.45);
+  background: linear-gradient(180deg, rgba(25, 135, 84, 0.08), #ffffff 70%);
+}
+
+.chart-card {
+  min-height: 360px;
+}
+
+.chart-box {
+  position: relative;
+  height: 280px;
+}
+
+.table-wrapper {
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.table thead th {
+  position: sticky;
+  top: 0;
+  background: #eef4f9;
+}
+
+@media (max-width: 575.98px) {
+  .app-header {
+    padding: 1rem;
+  }
+
+  .chart-box {
+    height: 240px;
+  }
+}
